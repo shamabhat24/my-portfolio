@@ -2,7 +2,7 @@
   padding: 60px 20px;
   text-align: center;
   color: white;
-  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  background: linear-gradient(to right, #0f2027, #203a43, #0f2935);
   min-height: 100vh;
 }
 .achievements-section h2 {
@@ -23,7 +23,7 @@
   display: flex;
   align-items: center;
   margin: 20px 0;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(7, 38, 54, 0.961);
   padding: 15px 20px;
   border-radius: 8px;
   transition: transform 0.2s ease, background 0.3s ease;
@@ -33,15 +33,13 @@
   background: rgba(255, 255, 255, 0.15);
 }
 .achievement-item .bullet {
-  width: 12px;
-  height: 12px;
+  width: 12px;height: 12px;
   background: #00d4ff;
   border-radius: 50%;
   margin-right: 15px;
   flex-shrink: 0;
 }
 .achievement-item p {
-  margin: 0;
-  font-size: 1rem;
+  margin: 0;font-size: 1rem;
   line-height: 1.5;
 }

@@ -3,11 +3,11 @@ import "./Home.css";
 import myphoto from "../Assets/photo.jpg";
 
 function Home() {
-  const [showContact, setShowContact] = useState(false);
+  const [showContact, setShowContact] = useState(false); 
 
   return (
     <div className="home-container">
-      
+
       <div className="text-section">
         <h1 className="fade-in">
           <span className="hello">Hello,</span>
@@ -32,6 +32,14 @@ function Home() {
             <i className="fab fa-linkedin"></i>
           </a>
           <a
+            href="https://github.com/shamabhat24"
+            target="_blank"
+            rel="noreferrer"
+            className="icon-btn"
+          >
+            <i className="fab fa-github"></i>
+          </a>
+          <a
             href="https://instagram.com/shama_bhat24"
             target="_blank"
             rel="noreferrer"
@@ -39,7 +47,7 @@ function Home() {
           >
             <i className="fab fa-instagram"></i>
           </a>
-
+          
           <button
             className="contact-btn"
             onClick={() => setShowContact(!showContact)}
@@ -50,8 +58,13 @@ function Home() {
 
         {showContact && (
           <div className="contact-info">
-            <p>Email: <a href="mailto:shamabhat24@gmail.com">shamabhat24@gmail.com</a></p>
-            <p>Phone: <a href="tel:+916361543740">+916361543740</a></p>
+            <p>
+              Email:{" "}
+              <a href="mailto:shamabhat24@gmail.com">shamabhat24@gmail.com</a>
+            </p>
+            <p>
+              Phone: <a href="tel:+916361543740">+91 63615 43740</a>
+            </p>
           </div>
         )}
       </div>
