@@ -8,16 +8,20 @@ function Projects() {
       desc: "A smart system to help elderly and disabled individuals control appliances using voice commands."
     },
     {
-      title: "Subnetted IPv4 Addressing (Cisco Packet Tracer)",
-      desc: "Designed and implemented a subnetting scheme with router & switch configurations."
+      title: "Simulation of CS Stage with Current Source Load",
+      desc: "This project simulates a MOSFET CS amplifier using a current source load,providing high output resistance, improved voltage gain."
     },
     {
       title: "Automatic Night Light using BJT",
-      desc: "Circuit-based project where a BJT automatically switches ON a light when it’s dark."
+      desc: "Circuit-based project where a BJT automatically switches ON a light when it's dark."
     },
     {
       title: " Smart Glove for Sign Language Translation",
       desc:"A wearable device that detects hand gestures and convert them into text or speech, enablind smoother communication between sign language users and others."
+    },
+    {
+      title: "Subnetted IPv4 Network Design using Cisco Packet Tracer",
+      desc:"This project involves subnetting a network, configuring devices in Cisco Packet Tracer, and testin connectivity to ensure efficient and reliable communication across network."
     }
   ];
 
