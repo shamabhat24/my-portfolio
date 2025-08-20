@@ -1,0 +1,107 @@
+.about-section {
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #010118, #00030b, #00070e);
+  padding: 60px 20px;
+}
+.about-container {
+  display: flex;
+  gap: 50px;
+  max-width: 1100px;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.about-img {
+  width: 280px;
+  height: 440px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #030708;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+.about-img:hover {
+  transform: scale(1.05);
+}
+.about-right {
+  flex: 2;
+  color: white;
+}
+.about-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #f4d5be, #e7c28b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+.about-list {
+  margin-bottom: 20px;
+  list-style: none;
+  padding: 0;
+}
+.about-list li {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+.about-btn {
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.about-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 20px rgba(255, 106, 0, 0.5);
+}
+.image-section {
+  max-width: 20%;
+}
+.photo-border {
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c2af20, #eff571);
+  display: inline-block;
+}
+
+.profile-photo {
+  width: 300px;
+  height: 370px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #222;
+}
+
+@media (max-width: 700px) {
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .text-section {
+    max-width: 100%;
+  }
+
+  .image-section {
+    margin-top: 30px;
+    max-width: 90%;
+  }
+}
